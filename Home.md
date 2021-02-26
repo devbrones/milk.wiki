@@ -4,6 +4,7 @@ Here you will find basic information on how to **compile** and **boot** the MILK
 
 ## Dependencies
 To successfully compile and boot the kernel you will need to have a machine or a virtual machine that runs on the x86 architecture.\
+Currently the wiki only gives information to compile the system from source on a linux based distro, although it is completely possible to compile the kernel in the WSL shell, for instructions on how to install WSL see this [link](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 ### For Linux/GNU users:
 you will need to have the following packages installed and running on the latest version on your linux machine\
 `   binutils,
